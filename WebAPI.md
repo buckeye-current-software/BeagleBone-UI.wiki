@@ -7,7 +7,7 @@
 
 ### Parameters
 `<messageName>`
-* how are we going to refer to CAN messages?
+CAN message name (string)
 
 ### Response
 JSON:
@@ -35,6 +35,6 @@ JSON:
 
 Variable       |  Meaning 
 ---------------|------------
-highVoltage    | The vehicle HV status (main_cont || precharge_cont), "True" or "False"
+highVoltage    | The vehicle HV status (main_cont \|\| precharge_cont), "True" or "False"
 EStop          | The state of the emergency stop button, "True" or "False" ("True" means the emergency stop is activated / open)
 FrameFault     | The vehicle frame fault status, "True" or "False"
