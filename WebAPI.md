@@ -22,6 +22,32 @@ messageValue   | The numeric value of the message
 messageStatus  | The status of the message, one of: "OK", "Warn", "Fail", "NoData"
 messageUnit    | The unit of the message (SI abbreviation), e.g., "kW" or "mV"
 
+## Multi-variable (system)
+### URI
+`/api/system/<systemName>`
+
+### Parameters
+`<systemName>`
+CAN system name (string): one of "powertrain", "charging", "heartbeats"
+
+### Response
+JSON: a list of messages as above
+`{
+   { <message1Name>: <message1Value>,
+     status: <message1Status>,
+     unit: <message1Unit> },
+   { <message2Name>: <message2Value>,
+     status: <message2Status>,
+     unit: <message2Unit> },
+... }`
+
+where the messages are the following: 
+systemName       |     Variables
+-----------------|---------------------
+"powertrain"     | PhaseAtemp, BusVoltage, MotorId, MotorTemp, MotorVelocity, PackTemp, PackSOC, PackBalance, PrechargeCont, MainCont, EStop
+"charging"       | <to be determined>
+"heartbeats"     | <to be determined>
+
 ## Bike status
 
 ### URI
