@@ -10,4 +10,15 @@
 * how are we going to refer to CAN messages?
 
 ### Response
-* what is the response?
+JSON:
+`{ <messageName>: <messageValue>,
+   status: <messageStatus>,
+   unit: <messageUnit> }`
+
+Variable       |  Meaning 
+---------------|------------
+messageName    | The message name passed in the request
+messageValue   | The numeric value of the message
+messageStatus  | The status of the message, one of: "OK", "Warn", "Fail", "NoData"
+messageUnit    | The unit of the message (SI abbreviation), e.g., "kW" or "mV"
+
