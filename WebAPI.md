@@ -42,8 +42,9 @@ JSON: a list of messages as above
 ... }`
 
 where the messages are the following: 
-systemName       |     Variables
------------------|---------------------
+
+systemName       | Variables
+-----------------|------------------
 "powertrain"     | PhaseAtemp, BusVoltage, MotorId, MotorTemp, MotorVelocity, PackTemp, PackSOC, PackBalance, PrechargeCont, MainCont, EStop
 "charging"       | <to be determined>
 "heartbeats"     | <to be determined>
