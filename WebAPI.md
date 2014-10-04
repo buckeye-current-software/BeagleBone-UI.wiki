@@ -23,6 +23,8 @@ messageStatus  | The status of the message, one of: "OK", "Warn", "Fail", "NoDat
 messageUnit    | The unit of the message (SI abbreviation), e.g., "kW" or "mV"
 
 ## Multi-variable (system)
+The `/api/system/` method allows for a predefined set of variables to be queried all at once.
+
 ### URI
 `/api/system/<systemName>`
 
@@ -46,8 +48,8 @@ where the messages are the following:
 systemName       | Variables
 -----------------|------------------
 "powertrain"     | PhaseAtemp, BusVoltage, MotorId, MotorTemp, MotorVelocity, PackTemp, PackSOC, PackBalance, PrechargeCont, MainCont, EStop
-"charging"       | <to be determined>
-"heartbeats"     | <to be determined>
+"charging"       | (to be determined)
+"heartbeats"     | (to be determined)
 
 ## Bike status
 
