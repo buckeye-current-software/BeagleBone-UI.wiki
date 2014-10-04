@@ -7,3 +7,7 @@
 * `PackTemp` (0-100)
 * `PackSOC` (0-1)
 * `PackBalance` (0-1)
+
+* `PrechargeCont` (0 or 1)
+* `MainCont` (0 or 1)
+* `EStop` (0 or 1)
