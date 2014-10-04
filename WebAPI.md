@@ -11,7 +11,8 @@ CAN message name (string)
 
 ### Response
 JSON:
-`{ <messageName>: <messageValue>,
+`{ messageName: <messageName>,
+   messageValue: <messageValue>,
    status: <messageStatus>,
    unit: <messageUnit> }`
 
@@ -35,10 +36,12 @@ CAN system name (string): one of "powertrain", "charging", "heartbeats"
 ### Response
 JSON: a list of messages as above
 `{
-   { <message1Name>: <message1Value>,
+   { messageName: <message1Name>
+     messageValue: <message1Value>,
      status: <message1Status>,
      unit: <message1Unit> },
-   { <message2Name>: <message2Value>,
+   { messageName: <message2Name>
+     messageValue: <message2Value>,
      status: <message2Status>,
      unit: <message2Unit> },
 ... }`
