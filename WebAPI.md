@@ -11,6 +11,12 @@ CAN message name (string)
 
 ### Response
 JSON:
+New:
+`{ messageName: <messageName>,
+   messageTime: <messageTime>,
+   messageValue: <messageValue> }`
+
+Outdated Hackathon structure:
 `{ messageName: <messageName>,
    messageValue: <messageValue>,
    status: <messageStatus>,
@@ -19,6 +25,7 @@ JSON:
 Variable       |  Meaning 
 ---------------|------------
 messageName    | The message name passed in the request
+messageTime    | The last time the message was received
 messageValue   | The numeric value of the message
 messageStatus  | The status of the message, one of: "OK", "Warn", "Fail", "NoData"
 messageUnit    | The unit of the message (SI abbreviation), e.g., "kW" or "mV"
@@ -35,6 +42,18 @@ CAN system name (string): one of "powertrain", "charging", "heartbeats"
 
 ### Response
 JSON: a list of messages as above
+
+New:
+`{
+   { messageName: <message1Name>
+     messageTime: <message1Time>,
+     messageValue: <message1Value> },
+   { messageName: <message2Name>
+     messageTime: <message2Time>,
+     messageValue: <message2Value> },
+... }`
+
+Outdated Hackathon structure:
 `{
    { messageName: <message1Name>
      messageValue: <message1Value>,
@@ -50,6 +69,7 @@ where the messages are the following:
 
 systemName       | Variables
 -----------------|------------------
+"batteries"      | Cell1VoltageAndState, Cell2VoltageAndState, ..., Cell108VoltageAndState
 "powertrain"     | PhaseAtemp, BusVoltage, MotorId, MotorTemp, MotorVelocity, PackTemp, PackSOC, PackBalance, PrechargeCont, MainCont, EStop
 "charging"       | (to be determined)
 "heartbeats"     | (to be determined)
