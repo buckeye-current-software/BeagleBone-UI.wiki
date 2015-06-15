@@ -12,9 +12,10 @@ CAN message name (string)
 ### Response
 JSON:
 New:
-`{ messageName: <messageName>,
+<messageName>: {
    messageTime: <messageTime>,
-   messageValue: <messageValue> }`
+   messageValue: <messageValue> 
+   }`
 
 Outdated Hackathon structure:
 `{ messageName: <messageName>,
@@ -45,12 +46,14 @@ JSON: a list of messages as above
 
 New:
 `{
-   { messageName: <message1Name>
-     messageTime: <message1Time>,
-     messageValue: <message1Value> },
-   { messageName: <message2Name>
-     messageTime: <message2Time>,
-     messageValue: <message2Value> },
+     <message1Name>: {
+         messageTime: <message1Time>,
+         messageValue: <message1Value> 
+     },
+     <message2Name>: {
+         messageTime: <message2Time>,
+         messageValue: <message2Value> 
+     },
 ... }`
 
 Outdated Hackathon structure:
